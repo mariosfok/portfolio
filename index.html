@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marios Fokianos | Personal Portfolio</title>
+
+  <!-- Google Fonts: Bricolage Grotesque (retro-modern headings), DM Sans (clean body), Caveat (human handwritten accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Link to our main stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       NAVIGATION BAR (Sticky header with desktop & mobile menu)
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <!-- Signature 70s triple warm stripe ribbon along the very top -->
+    <div class="retro-stripes" aria-hidden="true"></div>
+    <div class="container nav-container">
+      <a href="#top" class="logo">
+        Marios<span class="logo-dot">.</span>
+      </a>
+
+      <!-- Hamburger button visible only on smaller screens -->
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+
+      <!-- Main navigation links -->
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <!-- EDIT: Place your PDF file in this folder named Marios_Fokianos_CV.pdf -->
+          <li>
+            <a
+              href="Marios_Fokianos_CV.pdf"
+              download="Marios_Fokianos_CV.pdf"
+              class="btn btn-small"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download CV
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION (First impression with warm animated shapes)
+         ========================================================= -->
+    <section class="hero">
+      <!-- Decorative floating background circles (pure CSS animation) -->
+      <div class="hero-blob blob-yellow" aria-hidden="true"></div>
+      <div class="hero-blob blob-orange" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Left column: intro text and action buttons -->
+        <div class="hero-content">
+          <!-- EDIT: Update your current availability status anytime -->
+          <div class="status-badge hero-animate">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to opportunities &amp; collaborations
+          </div>
+
+          <h1 class="hero-title hero-animate delay-1">
+            Hi, I'm <span class="highlight">Marios Fokianos</span>.<br />
+            Building full-stack, data &amp; AI systems.
+          </h1>
+
+          <!-- EDIT: Feel free to refine this intro anytime -->
+          <p class="hero-subtitle hero-animate delay-2">
+            Final-year Applied Informatics student at the University of Macedonia working
+            across Full-Stack Development, Automated Testing &amp; CI/CD, Data Engineering,
+            and Applied AI — turning complex ideas into clean, end-to-end software.
+          </p>
+
+          <!-- Call-to-action buttons including direct CV download -->
+          <div class="hero-actions hero-animate delay-3">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <!-- EDIT: Make sure Marios_Fokianos_CV.pdf is saved in the same folder as index.html -->
+            <a
+              href="Marios_Fokianos_CV.pdf"
+              download="Marios_Fokianos_CV.pdf"
+              class="btn btn-mustard"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+
+        <!-- Right column: retro café postcard profile card (replace avatar with an <img> anytime) -->
+        <div class="hero-visual hero-animate delay-2">
+          <div class="profile-card">
+            <!-- Decorative 70s stripe bar across the top of the card -->
+            <div class="card-stripes" aria-hidden="true"></div>
+
+            <!-- Handwritten personal touch -->
+            <span class="handwritten-note">hey, that's me!</span>
+
+            <!-- Framed profile photo -->
+            <div class="avatar-frame">
+              <img
+                src="profile.jpg"
+                alt="Portrait of Marios Fokianos outdoors in autumn"
+                class="profile-photo"
+              />
+            </div>
+            <p class="profile-role">Software &amp; AI Engineer</p>
+            <p class="profile-location">Thessaloniki, Greece</p>
+
+            <!-- Small tilted sticker chips pinned around the card -->
+            <span class="floating-chip chip-top">Full-Stack &amp; AI</span>
+            <span class="floating-chip chip-bottom">Data &amp; Testing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT SECTION (Bio, highlights, and skill tags)
+         ========================================================= -->
+    <section class="section section-sand" id="about">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">A little bit about who I am</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- EDIT: Customize these paragraphs whenever you want -->
+          <div class="about-text" data-reveal>
+            <p>
+              I'm Marios Fokianos, a final-year Applied Informatics undergraduate at the
+              University of Macedonia in Thessaloniki. I enjoy working across the entire
+              software engineering lifecycle — from full-stack web applications and
+              RESTful APIs to data engineering, AI systems, and automated testing.
+            </p>
+            <p>
+              Through my undergraduate thesis in the RAISE Suite, my RAG system
+              Alexandria, and university coursework, I've gained hands-on experience with
+              Java (Spring Boot), Python (FastAPI), React, PostgreSQL, Docker, CI/CD, and
+              LLM workflows. I like understanding how every layer fits together — from
+              data pipelines and models to tests, interfaces, and deployment.
+            </p>
+
+            <!-- Quick highlight cards -->
+            <div class="about-highlights">
+              <div class="highlight-box">
+                <strong>Full-Stack</strong>
+                <span>Spring Boot, FastAPI &amp; React</span>
+              </div>
+              <div class="highlight-box">
+                <strong>AI &amp; Data</strong>
+                <span>RAG, LLMs &amp; QLoRA</span>
+              </div>
+              <div class="highlight-box">
+                <strong>Quality</strong>
+                <span>Testing, Docker &amp; CI/CD</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills list covering Full-Stack, AI, Data, Testing & DevOps -->
+          <div class="skills-card" data-reveal data-delay="120">
+            <h3 class="skills-title">Technical Stack</h3>
+            <!-- EDIT: Add or remove skills to match your exact stack -->
+            <ul class="skills-list">
+              <li class="skill-pill">Java &amp; Spring Boot</li>
+              <li class="skill-pill">Python &amp; FastAPI</li>
+              <li class="skill-pill">React &amp; JavaScript</li>
+              <li class="skill-pill">PostgreSQL &amp; SQL</li>
+              <li class="skill-pill">AI / RAG &amp; LLMs</li>
+              <li class="skill-pill">Data Pipelines &amp; pandas</li>
+              <li class="skill-pill">QLoRA Fine-Tuning</li>
+              <li class="skill-pill">Pytest &amp; JUnit Testing</li>
+              <li class="skill-pill">Docker &amp; CI/CD</li>
+              <li class="skill-pill">RESTful APIs</li>
+              <li class="skill-pill">C &amp; C#</li>
+              <li class="skill-pill">HTML5 / CSS3</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS SECTION (Marios's featured projects & coursework)
+         ========================================================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Selected Work</span>
+          <h2 class="section-title">Projects &amp; academic work</h2>
+          <p class="section-description">
+            A snapshot of the AI systems, data tooling, and computer science coursework
+            I've been focusing on.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project Card 1: AI Data Quality in RAISE Suite (Undergraduate Thesis) -->
+          <article class="project-card" data-reveal>
+            <div class="project-thumb thumb-terracotta">
+              <span class="project-category">Undergraduate Thesis</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">RAISE Suite — AI Data Quality</h3>
+              <p class="project-desc">
+                End-to-end full-stack AI data quality platform featuring a React
+                dashboard, Java (Spring Boot) &amp; PostgreSQL backend, an async Python
+                (FastAPI) service with 20 pandas/scikit-learn tools &amp; LLM workflows,
+                Docker Compose, Pytest/JUnit + GitHub Actions CI, and QLoRA fine-tuning
+                of Qwen3-4B.
+              </p>
+              <ul class="project-tags">
+                <li>Full-Stack</li>
+                <li>Spring Boot &amp; FastAPI</li>
+                <li>React &amp; PostgreSQL</li>
+                <li>Testing &amp; CI/CD</li>
+                <li>AI &amp; QLoRA</li>
+              </ul>
+              <!-- EDIT: Replace href with the specific RAISE repository link -->
+              <div class="project-links">
+                <a
+                  href="https://github.com/mariosfok"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  GitHub Repo &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2: Alexandria (RAG System in Development) -->
+          <article class="project-card" data-reveal data-delay="100">
+            <div class="project-thumb thumb-honey">
+              <span class="project-category">In Development</span>
+            </div>
+            <div class="project-body">
+              <!-- EDIT: Update features as Alexandria evolves -->
+              <h3 class="project-title">Alexandria (RAG System)</h3>
+              <p class="project-desc">
+                A Retrieval-Augmented Generation (RAG) system currently in active
+                development, built to index custom knowledge sources, retrieve relevant
+                context accurately, and generate grounded answers with modern LLMs.
+              </p>
+              <ul class="project-tags">
+                <li>RAG</li>
+                <li>Python</li>
+                <li>LLMs</li>
+                <li>Vector Search</li>
+              </ul>
+              <!-- EDIT: Replace href with Alexandria's repository link once public -->
+              <div class="project-links">
+                <a
+                  href="https://github.com/mariosfok"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  Follow on GitHub &rarr;
+                </a>
+                <span class="text-link muted">Active Dev</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3: University Coursework (UoM Applied Informatics) -->
+          <article class="project-card" data-reveal data-delay="200">
+            <div class="project-thumb thumb-cocoa">
+              <span class="project-category">University of Macedonia</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">CS Coursework &amp; Foundations</h3>
+              <p class="project-desc">
+Applied Informatics coursework covering Object-Oriented Programming (Java, Python, C#), Data Structures & Algorithms (Java), Relational Database Design & SQL, Android Application Development (Java), and SAP fundamentals and enterprise business processes.
+              </p>
+              <ul class="project-tags">
+                <li>Java / C# / Python</li>
+                <li>DSA</li>
+                <li>SQL Databases</li>
+                <li>Android SDK</li>
+              </ul>
+              <div class="project-links">
+                <a
+                  href="https://github.com/mariosfok"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  Browse GitHub &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION (Direct contact, socials & interactive form)
+         ========================================================= -->
+    <section class="section section-sand" id="contact">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let's connect and talk tech</h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left column: invitation, socials & direct contact info -->
+          <div class="contact-info" data-reveal>
+            <p class="contact-lead">
+              Interested in collaborating across full-stack engineering, testing, data,
+              or AI systems — or just want to connect? Send a message via the form or
+              reach out directly below.
+            </p>
+
+            <!-- Social & Direct Contact Links with clean inline SVG icons -->
+            <div class="social-list">
+              <!-- LinkedIn -->
+              <a
+                href="https://www.linkedin.com/in/marios-fokianos-41ab62334"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-card"
+              >
+                <span class="social-icon" aria-hidden="true">
+                  <!-- LinkedIn SVG Icon -->
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="social-name">LinkedIn</span>
+                  <span class="social-handle">linkedin.com/in/marios-fokianos-41ab62334</span>
+                </div>
+              </a>
+
+              <!-- GitHub -->
+              <a
+                href="https://github.com/mariosfok"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-card"
+              >
+                <span class="social-icon" aria-hidden="true">
+                  <!-- GitHub SVG Icon -->
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="social-name">GitHub</span>
+                  <span class="social-handle">github.com/mariosfok</span>
+                </div>
+              </a>
+
+              <!-- Email -->
+              <a href="mailto:mariosfokianos1@gmail.com" class="social-card">
+                <span class="social-icon" aria-hidden="true">
+                  <!-- Email SVG Icon -->
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="social-name">Email</span>
+                  <span class="social-handle">mariosfokianos1@gmail.com</span>
+                </div>
+              </a>
+
+              <!-- Phone -->
+              <a href="tel:+306983067655" class="social-card">
+                <span class="social-icon" aria-hidden="true">
+                  <!-- Phone SVG Icon -->
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="social-name">Phone</span>
+                  <span class="social-handle">+30 698 306 7655</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right column: interactive contact form (validated by script.js) -->
+          <form class="contact-form" id="contact-form" novalidate data-reveal data-delay="120">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="e.g. Nikos Papadopoulos"
+                required
+              />
+              <span class="error-message" id="name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="e.g. nikos@example.com"
+                required
+              />
+              <span class="error-message" id="email-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+              <span class="error-message" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+            </button>
+
+            <!-- Status box updated by JavaScript after submitting -->
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER (Warm chocolate brown footer with 70s stripe top)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="retro-stripes" aria-hidden="true"></div>
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year">2026</span> Marios Fokianos. Crafted with warmth.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Link to our JavaScript file at the end of body so HTML loads first -->
+  <script src="script.js"></script>
+</body>
+</html>
