@@ -130,8 +130,8 @@ function initContactForm() {
   const submitButton = form.querySelector('button[type="submit"]');
   const defaultButtonText = submitButton ? submitButton.textContent : "Send Message";
 
-  // FormSubmit AJAX endpoint — forwards submissions directly to your Gmail
-  const FORM_ENDPOINT = "https://formsubmit.co/ajax/mariosfokianos1@gmail.com";
+  // FormSubmit AJAX endpoint using your anonymous token (keeps your email private)
+  const FORM_ENDPOINT = "https://formsubmit.co/ajax/725af9e0994ef41d72caa1ca3d2530dc";
 
   // Helper function to show or clear a field's error message
   function setFieldError(inputElement, errorElement, message) {

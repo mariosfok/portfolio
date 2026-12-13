@@ -418,8 +418,17 @@ Applied Informatics coursework covering Object-Oriented Programming (Java, Pytho
             </div>
           </div>
 
-          <!-- Right column: interactive contact form (validated by script.js) -->
-          <form class="contact-form" id="contact-form" novalidate data-reveal data-delay="120">
+          <!-- Right column: interactive contact form (validated & sent via AJAX by script.js) -->
+          <form
+            class="contact-form"
+            id="contact-form"
+            action="https://formsubmit.co/725af9e0994ef41d72caa1ca3d2530dc"
+            method="POST"
+            novalidate
+            data-reveal
+            data-delay="120"
+          >
+            <input type="hidden" name="_subject" value="New Portfolio Contact Message" />
             <div class="form-group">
               <label for="name">Your Name</label>
               <input
