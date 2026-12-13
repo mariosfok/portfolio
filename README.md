@@ -13,7 +13,6 @@ A warm, retro-inspired personal portfolio website built with **HTML5, CSS3, and 
 - **Responsive Layout:** Adapts cleanly across desktop, tablet, and mobile screens using CSS Grid, Flexbox, and a mobile dropdown navigation menu.
 - **Smooth Animations:** Pure CSS keyframe animations and scroll-reveal effects powered by the browser's `IntersectionObserver` API (respecting `prefers-reduced-motion`).
 - **Active Navigation Highlighting:** Automatically highlights the current section in the sticky navbar as you scroll.
-- **Interactive Contact Form:** Client-side validation with real-time error clearing and status feedback.
 - **Direct CV Download & Social Links:** Quick access to download my CV (`marios_fokianos_cv.pdf`) along with LinkedIn, GitHub, email, and phone links.
 
 ---
@@ -22,7 +21,7 @@ A warm, retro-inspired personal portfolio website built with **HTML5, CSS3, and 
 
 - **HTML5** — Semantic structure (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`)
 - **CSS3** — Custom properties, Grid, Flexbox, `@keyframes`, and responsive media queries
-- **JavaScript (ES6+)** — `IntersectionObserver` for scroll effects, DOM manipulation, and form validation (no external libraries or build tools required)
+- **JavaScript (ES6+)** — `IntersectionObserver` for scroll effects, active nav highlighting, and mobile menu toggle (no external libraries or build tools required)
 
 ---
 
@@ -32,7 +31,7 @@ A warm, retro-inspired personal portfolio website built with **HTML5, CSS3, and 
 portfolio-website/
 ├── index.html             # Page structure and portfolio content
 ├── styles.css             # Warm retro theme, layout, and animations
-├── script.js              # Mobile menu, scroll-reveal, active nav, and form validation
+├── script.js              # Mobile menu, scroll-reveal, active nav, and footer year
 ├── profile.jpg            # Portrait photo displayed in the hero card
 ├── marios_fokianos_cv.pdf # Downloadable CV
 └── README.md              # Project documentation
