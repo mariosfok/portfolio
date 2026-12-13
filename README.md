@@ -14,7 +14,7 @@ A warm, retro-inspired personal portfolio website built with **HTML5, CSS3, and 
 - **Smooth Animations:** Pure CSS keyframe animations and scroll-reveal effects powered by the browser's `IntersectionObserver` API (respecting `prefers-reduced-motion`).
 - **Active Navigation Highlighting:** Automatically highlights the current section in the sticky navbar as you scroll.
 - **Interactive Contact Form:** Client-side validation with real-time error clearing and status feedback.
-- **Direct CV Download & Social Links:** Quick access to download my CV (`Marios_Fokianos_CV.pdf`) along with LinkedIn, GitHub, email, and phone links.
+- **Direct CV Download & Social Links:** Quick access to download my CV (`marios_fokianos_cv.pdf`) along with LinkedIn, GitHub, email, and phone links.
 
 ---
 
@@ -34,7 +34,7 @@ portfolio-website/
 ├── styles.css             # Warm retro theme, layout, and animations
 ├── script.js              # Mobile menu, scroll-reveal, active nav, and form validation
 ├── profile.jpg            # Portrait photo displayed in the hero card
-├── Marios_Fokianos_CV.pdf # Downloadable CV (add your PDF file here)
+├── marios_fokianos_cv.pdf # Downloadable CV
 └── README.md              # Project documentation
 ```
 
