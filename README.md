@@ -3,7 +3,7 @@
 A warm, retro-inspired personal portfolio website built with **HTML5, CSS3, and Vanilla JavaScript**. Designed to present my background in Full-Stack Development, Automated Testing & CI/CD, Data Engineering, and Applied AI.
 
 <!-- EDIT: Replace with your live URL once deployed (e.g. GitHub Pages or Netlify) -->
-> **Live Demo:** _Coming soon (e.g. `https://mariosfok.github.io`)_
+> **Live Demo:**  https://mariosfok.github.io/portfolio/
 
 ---
 
@@ -38,19 +38,6 @@ portfolio-website/
 └── README.md              # Project documentation
 ```
 
----
-
-## Run Locally
-
-Because this is a static site with no build step, you can run it immediately:
-
-1. **Clone or download** this repository:
-   ```bash
-   git clone https://github.com/mariosfok/<your-repo-name>.git
-   ```
-2. **Open `index.html`** directly in your browser (or use an extension like VS Code **Live Server**).
-
----
 
 ## Contact
 
