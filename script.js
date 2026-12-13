@@ -127,6 +127,11 @@ function initContactForm() {
   const emailError = document.getElementById("email-error");
   const messageError = document.getElementById("message-error");
   const formStatus = document.getElementById("form-status");
+  const submitButton = form.querySelector('button[type="submit"]');
+  const defaultButtonText = submitButton ? submitButton.textContent : "Send Message";
+
+  // FormSubmit AJAX endpoint — forwards submissions directly to your Gmail
+  const FORM_ENDPOINT = "https://formsubmit.co/ajax/mariosfokianos1@gmail.com";
 
   // Helper function to show or clear a field's error message
   function setFieldError(inputElement, errorElement, message) {
@@ -145,8 +150,8 @@ function initContactForm() {
   emailInput.addEventListener("input", () => setFieldError(emailInput, emailError, ""));
   messageInput.addEventListener("input", () => setFieldError(messageInput, messageError, ""));
 
-  // Handle form submission
-  form.addEventListener("submit", (event) => {
+  // Handle form submission asynchronously so we can send the email without reloading
+  form.addEventListener("submit", async (event) => {
     // Prevent the browser from reloading the page
     event.preventDefault();
 
@@ -187,13 +192,57 @@ function initContactForm() {
       return;
     }
 
-    // Success feedback (for a static site, this simulates sending).
-    // TIP: When you publish online, connect this to Formspree or EmailJS to receive real emails!
-    formStatus.textContent = `Thank you, ${nameValue}! Your message has been prepared.`;
-    formStatus.className = "form-status success";
+    // FormSubmit requires HTTP/HTTPS (e.g. Live Server or GitHub Pages), not file://
+    if (window.location.protocol === "file:") {
+      formStatus.textContent =
+        "To send real emails, open the site via a local server (e.g. VS Code Live Server) or publish it online (e.g. GitHub Pages).";
+      formStatus.className = "form-status error";
+      return;
+    }
 
-    // Clear all form fields after a successful submit
-    form.reset();
+    // Disable button while sending to prevent duplicate submissions
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = "Sending...";
+    }
+    formStatus.textContent = "";
+    formStatus.className = "form-status";
+
+    try {
+      const response = await fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name: nameValue,
+          email: emailValue,
+          message: messageValue,
+          _subject: `New portfolio message from ${nameValue}`,
+        }),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok || data.success === "false") {
+        throw new Error(data.message || "Failed to send message.");
+      }
+
+      formStatus.textContent = `Thank you, ${nameValue}! Your message has been sent.`;
+      formStatus.className = "form-status success";
+      form.reset();
+    } catch (error) {
+      formStatus.textContent =
+        "Could not send right now. Please email mariosfokianos1@gmail.com directly.";
+      formStatus.className = "form-status error";
+    } finally {
+      // Always restore the submit button whether the request succeeded or failed
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.textContent = defaultButtonText;
+      }
+    }
   });
 }
 
