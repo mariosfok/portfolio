@@ -13,7 +13,7 @@ A warm, retro-inspired personal portfolio website built with **HTML5, CSS3, and 
 - **Responsive Layout:** Adapts cleanly across desktop, tablet, and mobile screens using CSS Grid, Flexbox, and a mobile dropdown navigation menu.
 - **Smooth Animations:** Pure CSS keyframe animations and scroll-reveal effects powered by the browser's `IntersectionObserver` API (respecting `prefers-reduced-motion`).
 - **Active Navigation Highlighting:** Automatically highlights the current section in the sticky navbar as you scroll.
-- **Direct CV Download & Social Links:** Quick access to download my CV (`marios_fokianos_cv.pdf`) along with LinkedIn, GitHub, email, and phone links.
+- **Direct CV Download & Social Links:** Quick access to download my CV (`marios_fokianos_cv.pdf`) along with LinkedIn, GitHub, and email links.
 
 ---
 
