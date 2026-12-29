@@ -19,11 +19,12 @@
   <!-- Link to our main stylesheet -->
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<!-- id="top" lives on <body> (not the sticky <header>) so #top links always scroll to the top of the page -->
+<body id="top">
   <!-- =========================================================
        NAVIGATION BAR (Sticky header with desktop & mobile menu)
        ========================================================= -->
-  <header class="site-header" id="top">
+  <header class="site-header">
     <!-- Signature 70s triple warm stripe ribbon along the very top -->
     <div class="retro-stripes" aria-hidden="true"></div>
     <div class="container nav-container">
@@ -168,12 +169,14 @@
               software engineering lifecycle — from full-stack web applications and
               RESTful APIs to data engineering, AI systems, and automated testing.
             </p>
+            <!-- Mention both featured projects by their current names for consistency -->
             <p>
-              Through my undergraduate thesis in the RAISE Suite, my RAG system
-              Alexandria, and university coursework, I've gained hands-on experience with
-              Java (Spring Boot), Python (FastAPI), React, PostgreSQL, Docker, CI/CD, and
-              LLM workflows. I like understanding how every layer fits together — from
-              data pipelines and models to tests, interfaces, and deployment.
+              Through my undergraduate thesis project DataVeric, my Self-Checking RAG
+              assistant Alexandria, and university coursework, I've gained hands-on
+              experience with Java (Spring Boot), Python (FastAPI), React, PostgreSQL,
+              Docker, CI/CD, MCP servers, and LLM workflows. I like understanding how
+              every layer fits together — from data pipelines and models to tests,
+              interfaces, and deployment.
             </p>
 
             <!-- Quick highlight cards -->
@@ -231,69 +234,88 @@
         </div>
 
         <div class="projects-grid">
-          <!-- Project Card 1: AI Data Quality in RAISE Suite (Undergraduate Thesis) -->
+          <!-- Project Card 1: DataVeric (Undergraduate Thesis — AI Data Quality Platform & MCP Server) -->
           <article class="project-card" data-reveal>
             <div class="project-thumb thumb-terracotta">
               <span class="project-category">Undergraduate Thesis</span>
             </div>
             <div class="project-body">
-              <h3 class="project-title">RAISE Suite — AI Data Quality</h3>
+              <h3 class="project-title">DataVeric — AI Data Quality Platform</h3>
               <p class="project-desc">
-                End-to-end full-stack AI data quality platform featuring a React
-                dashboard, Java (Spring Boot) &amp; PostgreSQL backend, an async Python
-                (FastAPI) service with 20 pandas/scikit-learn tools &amp; LLM workflows,
-                Docker Compose, Pytest/JUnit + GitHub Actions CI, and QLoRA fine-tuning
-                of Qwen3-4B.
+                Full-stack, containerized AI data quality &amp; FAIR/maDMP governance
+                platform built with React 19, Spring Boot (Java 21), PostgreSQL, and
+                FastAPI. Features a 3-phase autonomous audit with 20 pandas/scikit-learn
+                tools, a row-level verification gate, interactive AI Analyst chat, QLoRA
+                fine-tuning (Qwen3-4B), and a standalone local MCP Server on PyPI.
               </p>
               <ul class="project-tags">
                 <li>Full-Stack</li>
                 <li>Spring Boot &amp; FastAPI</li>
                 <li>React &amp; PostgreSQL</li>
-                <li>Testing &amp; CI/CD</li>
+                <li>MCP Server</li>
                 <li>AI &amp; QLoRA</li>
               </ul>
-              <!-- EDIT: Replace href with the specific RAISE repository link -->
+              <!-- Direct links to GitHub repository, hosted Vercel demo, and PyPI MCP package -->
               <div class="project-links">
                 <a
-                  href="https://github.com/mariosfok"
+                  href="https://github.com/mariosfok/dataveric"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="text-link"
                 >
                   GitHub Repo &rarr;
                 </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Project Card 2: Alexandria (RAG System in Development) -->
-          <article class="project-card" data-reveal data-delay="100">
-            <div class="project-thumb thumb-honey">
-              <span class="project-category">In Development</span>
-            </div>
-            <div class="project-body">
-              <!-- EDIT: Update features as Alexandria evolves -->
-              <h3 class="project-title">Alexandria (RAG System)</h3>
-              <p class="project-desc">
-                A Retrieval-Augmented Generation (RAG) system currently in active
-                development, built to index custom knowledge sources, retrieve relevant
-                context accurately, and generate grounded answers with modern LLMs.
-              </p>
-              <ul class="project-tags">
-                <li>RAG</li>
-                <li>Python</li>
-                <li>LLMs</li>
-                <li>Vector Search</li>
-              </ul>
-              <!-- EDIT: Replace href with Alexandria's repository link once public -->
-              <div class="project-links">
                 <a
-                  href="https://github.com/mariosfok"
+                  href="https://dataveric.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="text-link"
                 >
-                  Follow on GitHub &rarr;
+                  Live Demo &rarr;
+                </a>
+                <a
+                  href="https://pypi.org/project/dataveric-mcp/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  PyPI MCP &rarr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2: Alexandria (Personal Knowledge Base — 4-Stage Self-Checking RAG) -->
+          <article class="project-card" data-reveal data-delay="100">
+            <div class="project-thumb thumb-honey">
+              <span class="project-category">Active Development</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Alexandria — Self-Checking RAG</h3>
+              <p class="project-desc">
+                Personal Knowledge Base Assistant for .txt and .pdf documents (English
+                &amp; Greek) built with a 4-stage Self-Checking RAG pipeline: follow-up
+                contextualization, thresholded ChromaDB retrieval with query rewriting,
+                grounded Markdown answers with inline [n] citations via Google Gemini,
+                and automated hallucination verification — via a FastAPI + React web app
+                and CLI.
+              </p>
+              <ul class="project-tags">
+                <li>Self-Checking RAG</li>
+                <li>LangChain &amp; Gemini</li>
+                <li>ChromaDB</li>
+                <li>FastAPI &amp; React</li>
+                <li>Pytest</li>
+              </ul>
+              <!-- Direct link to Alexandria GitHub repository -->
+              <div class="project-links">
+                <a
+                  href="https://github.com/mariosfok/alexandria"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  GitHub Repo &rarr;
                 </a>
                 <span class="text-link muted">Active Dev</span>
               </div>

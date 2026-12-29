@@ -748,9 +748,11 @@ ul {
   border-radius: 6px;
 }
 
+/* Wrap project links onto a new line if a card has multiple links on narrow screens */
 .project-links {
   display: flex;
-  gap: 1.35rem;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.25rem;
   padding-top: 1rem;
   border-top: 2px dashed rgba(59, 35, 20, 0.22);
 }
